@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-identity-links",
   "version": "1.0.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/identity-links"
+  },
   "license": "MIT",
   "type": "module",
   "main": "src/index.ts",
