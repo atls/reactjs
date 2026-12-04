@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-upload",
   "version": "1.0.4",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/upload"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "main": "src/index.ts",

@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-kratos-browser-flows",
   "version": "0.1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/kratos-browser-flows"
+  },
   "license": "BSD-3-Clause",
   "main": "src/index.ts",
   "files": [

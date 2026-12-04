@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-kratos",
   "version": "0.1.2",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/react-kratos"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {

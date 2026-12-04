@@ -1,6 +1,11 @@
 {
   "name": "@atls/react-identity-user-provider",
   "version": "0.1.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/identity-user-provider"
+  },
   "license": "BSD-3-Clause",
   "main": "src/index.ts",
   "files": [

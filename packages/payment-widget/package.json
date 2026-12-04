@@ -1,6 +1,11 @@
 {
   "name": "@atls/tinkoff-payment-widget",
   "version": "0.2.1",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/atls/reactjs.git",
+    "directory": "packages/payment-widget"
+  },
   "license": "BSD-3-Clause",
   "type": "module",
   "exports": {
