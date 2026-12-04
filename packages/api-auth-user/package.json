@@ -1,6 +1,6 @@
 {
   "name": "@atls/react-api-auth-user",
-  "version": "0.0.10",
+  "version": "0.0.11",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/reactjs.git",
@@ -17,7 +17,7 @@
     "postpack": "rm -rf dist"
   },
   "devDependencies": {
-    "@atls/react-user": "workspace:0.1.48",
+    "@atls/react-user": "workspace:0.1.49",
     "@types/react": "18.3.6",
     "react": "^18.2.0"
   },

@@ -1,6 +1,6 @@
 {
   "name": "@atls/react-identity-user-provider",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/atls/reactjs.git",
@@ -20,7 +20,7 @@
     "tldjs": "^2.3.1"
   },
   "devDependencies": {
-    "@atls/react-user": "workspace:0.1.48",
+    "@atls/react-user": "workspace:0.1.49",
     "@types/react": "18.3.6",
     "@types/tldjs": "2.3.4",
     "react": "18.2.0"
